@@ -56,10 +56,10 @@ jobs:
         run: npm ci
 
       - name: Initialize Tauri Android project
-        run: npm run tauri android init
+        run: npm run tauri -- android init
 
       - name: Build APK
-        run: npm run tauri android build -- --apk --target aarch64
+        run: npm run tauri -- android build --apk --target aarch64
 
       - name: Locate APK
         id: apk
